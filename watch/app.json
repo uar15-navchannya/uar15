@@ -1,0 +1,34 @@
+{
+  "configVersion": "v2",
+  "app": {
+    "appId": 1058015,
+    "appName": "UAR-15S",
+    "appType": "app",
+    "version": { "code": 1, "name": "1.0.0" },
+    "icon": "icon.png",
+    "vender": "uar15",
+    "description": "UAR-15S: ТТХ-тест, розбирання на час, облік обслуговування"
+  },
+  "permissions": ["device:os.local_storage"],
+  "runtime": {
+    "apiVersion": { "compatible": "2.0", "target": "2.0", "minVersion": "2.0" }
+  },
+  "debug": false,
+  "targets": {
+    "trex2": {
+      "module": {
+        "page": { "pages": ["page/home", "page/quiz", "page/drill", "page/service"] }
+      },
+      "platforms": [
+        { "name": "trex2", "deviceSource": 418 },
+        { "name": "trex2-w", "deviceSource": 419 }
+      ],
+      "designWidth": 454
+    }
+  },
+  "i18n": {
+    "en-US": { "appName": "UAR-15S" },
+    "uk-UA": { "appName": "UAR-15S" }
+  },
+  "defaultLanguage": "en-US"
+}
